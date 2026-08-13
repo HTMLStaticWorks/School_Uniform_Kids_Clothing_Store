@@ -1,1 +1,619 @@
-test2
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Uniform & Kids Clothing Store</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Premium school uniforms, footwear and everyday essentials carefully selected for comfort, durability and the right fit. Start the school year ready.">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛡️</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+
+    <style>
+        /* Dark Mode Fixes */
+        [data-theme="dark"] body,
+        [data-theme="dark"] p,
+        [data-theme="dark"] h1,
+        [data-theme="dark"] h2,
+        [data-theme="dark"] h3,
+        [data-theme="dark"] h4,
+        [data-theme="dark"] h5,
+        [data-theme="dark"] h6,
+        [data-theme="dark"] label,
+        [data-theme="dark"] span:not(.badge),
+        [data-theme="dark"] .text-muted,
+        [data-theme="dark"] .text-dark {
+            color: #ffffff !important;
+        }
+
+        [data-theme="dark"] .bg-light,
+        [data-theme="dark"] .bg-white,
+        [data-theme="dark"] .premium-card,
+        [data-theme="dark"] .bg-secondary-section {
+            background-color: var(--bg-card) !important;
+            border-color: var(--border-color) !important;
+        }
+
+        [data-theme="dark"] .bg-light h4,
+        [data-theme="dark"] .bg-light p,
+        [data-theme="dark"] .bg-white h3,
+        [data-theme="dark"] .bg-white p,
+        [data-theme="dark"] .premium-card h3,
+        [data-theme="dark"] .premium-card p,
+        [data-theme="dark"] .premium-card h4,
+        [data-theme="dark"] .premium-card h5 {
+            color: #fff !important;
+        }
+
+        [data-theme="dark"] .floating-detail {
+            background: var(--bg-card) !important;
+            color: #ffffff !important;
+            border: 1px solid var(--border-color);
+        }
+
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            background: #fff;
+            border-radius: 50%;
+            border: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: var(--shadow-card);
+        }
+
+        [data-theme="dark"] .icon-circle {
+            background: var(--bg-primary) !important;
+        }
+
+        [data-theme="dark"] .icon-circle i {
+            color: #ffffff !important;
+        }
+
+
+
+        /* Hero Section Specific Styles */
+        .hero-section {
+            padding: var(--spacing-xxl) 0;
+            overflow: hidden;
+            background-color: var(--bg-primary);
+        }
+
+        .hero-content h1 {
+            font-size: 60px;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .hero-image-wrapper {
+            position: relative;
+            height: 600px;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Animation System: THE MORNING ROUTINE */
+        .slide-in-right {
+            animation: slideInRight 1s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+            opacity: 0;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .floating-detail {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 12px 20px;
+            border-radius: var(--border-radius-md);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--color-primary);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .detail-1 {
+            top: 15%;
+            left: -20px;
+            animation-delay: 0s;
+        }
+
+        .detail-2 {
+            bottom: 20%;
+            right: -20px;
+            animation-delay: 1s;
+        }
+
+        .detail-3 {
+            top: 50%;
+            left: -30px;
+            animation-delay: 2s;
+        }
+
+        /* Category Cards */
+        .category-card {
+            text-align: center;
+            text-decoration: none;
+            display: block;
+        }
+
+        .category-card h3 {
+            margin-top: var(--spacing-md);
+            font-size: 20px;
+            color: var(--color-primary);
+            transition: var(--transition-fast);
+        }
+
+        .category-card:hover h3 {
+            color: var(--color-secondary-accent);
+        }
+
+        /* Testimonial */
+        .testimonial-card {
+            background-color: var(--bg-card);
+            padding: var(--spacing-xl);
+            border-radius: var(--border-radius-lg);
+            border: 1px solid var(--border-color);
+            position: relative;
+        }
+
+        .testimonial-card i {
+            font-size: 40px;
+            color: var(--color-secondary-accent);
+            opacity: 0.2;
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold"
+                style="color: var(--color-primary); font-size: 24px;" href="index.html">
+                <i class="fa-solid fa-shield-halved me-2 text-accent" style="color: var(--color-secondary-accent)"></i>
+                SchoolReady
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse"
+                data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link " href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schools.html">Schools</a></li>
+                    <li class="nav-item"><a class="nav-link" href="uniforms.html">Uniforms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="size-guide.html">Size Guide</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bulk-orders.html">Bulk Orders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="cart.html" class="nav-link position-relative">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                            style="font-size: 10px;">2</span>
+                    </a>
+                    <a href="#" id="themeToggle" class="nav-link"><i class="fa-solid fa-moon"></i></a>
+                    <a href="#" id="rtlToggle" class="nav-link fw-bold">RTL</a>
+                    <a href="register.html" class="btn btn-primary btn-sm ms-2"
+                        style="height: 40px; padding: 0 20px;">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section position-relative overflow-hidden">
+        <div class="position-absolute top-0 start-0 w-100 h-100"
+            style="background: linear-gradient(135deg, rgba(var(--color-primary-rgb), 0.05) 0%, rgba(var(--color-secondary-accent-rgb), 0.1) 100%);">
+        </div>
+        <div class="container position-relative z-1">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content animate-ready">
+                    <span class="text-uppercase fw-bold"
+                        style="color: var(--color-primary-accent); letter-spacing: 2px;">Schoolwear, Made Simple</span>
+                    <h1 class="mt-3 display-4 fw-bold text-dark tracking-tight">Everything They Need For A Confident
+                        School Day.</h1>
+                    <p class="fs-5 mb-5 text-muted">School uniforms, footwear and everyday essentials carefully selected
+                        for comfort, durability and the right fit.</p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="uniforms.html" class="btn btn-primary">Shop Uniforms</a>
+                        <a href="schools.html" class="btn btn-secondary">Find Your School</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0">
+                    <div class="hero-image-wrapper slide-in-right">
+                        <!-- Placeholder for AI generated image -->
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=2070&auto=format&fit=crop"
+                            alt="Child in school uniform walking in campus">
+
+                        <!-- Floating Details Animation -->
+                        <div class="floating-detail detail-1">
+                            <i class="fa-solid fa-check-circle" style="color: var(--color-supporting)"></i>
+                            Premium Blazer
+                        </div>
+                        <div class="floating-detail detail-2">
+                            <i class="fa-solid fa-shoe-prints" style="color: var(--color-secondary-accent)"></i>
+                            Durable Footwear
+                        </div>
+                        <div class="floating-detail detail-3">
+                            <i class="fa-solid fa-backpack" style="color: var(--color-primary)"></i>
+                            Ergonomic Bag
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Find Your School -->
+    <section class="section-padding bg-secondary-section">
+        <div class="container">
+            <div class="text-center mb-5 animate-ready">
+                <h2>Start With Your School.</h2>
+                <p>Find the exact uniform requirements for your school.</p>
+            </div>
+
+            <!-- School Selector -->
+            <div class="premium-card p-4 mx-auto mb-5 animate-ready delay-100" style="max-width: 800px;">
+                <form class="row g-3">
+                    <div class="col-md-4">
+                        <select class="form-select" style="height: 52px; border-color: var(--border-color);">
+                            <option selected>City</option>
+                            <option value="1">London</option>
+                            <option value="2">Manchester</option>
+                            <option value="3">Birmingham</option>
+                        </select>
+                    </div>
+                    <div class="col-md-5">
+                        <input type="text" class="form-control" placeholder="Search your school"
+                            style="height: 52px; border-color: var(--border-color);">
+                    </div>
+                    <div class="col-md-3">
+                        <button type="submit" class="btn btn-primary w-100">Search</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- School Cards -->
+            <div class="row g-4">
+                <div class="col-12 col-lg-4 animate-ready delay-100">
+                    <div class="premium-card h-100 p-4 text-center">
+                        <div class="mb-3 d-flex justify-content-center">
+                            <div class="icon-circle">
+                                <i class="fa-solid fa-school fs-3" style="color: var(--color-primary);"></i>
+                            </div>
+                        </div>
+                        <h4 class="mb-1">St. Mary's Academy</h4>
+                        <p class="small text-muted mb-3"><i class="fa-solid fa-location-dot me-1"></i> London, UK</p>
+                        <div class="d-flex justify-content-between mb-4 small">
+                            <span>Grades 1-12</span>
+                            <span style="color: var(--color-supporting)"><i class="fa-solid fa-check me-1"></i> Full
+                                Uniform</span>
+                        </div>
+                        <a href="school-details.html" class="btn btn-secondary w-100 mt-auto">View Uniform</a>
+                    </div>
+                </div>
+                <!-- Duplicate for visual filler -->
+                <div class="col-12 col-lg-4 animate-ready delay-200">
+                    <div class="premium-card h-100 p-4 text-center">
+                        <div class="mb-3 d-flex justify-content-center">
+                            <div class="icon-circle">
+                                <i class="fa-solid fa-graduation-cap fs-3" style="color: var(--color-primary);"></i>
+                            </div>
+                        </div>
+                        <h4 class="mb-1">Oakridge International</h4>
+                        <p class="small text-muted mb-3"><i class="fa-solid fa-location-dot me-1"></i> Manchester, UK
+                        </p>
+                        <div class="d-flex justify-content-between mb-4 small">
+                            <span>Grades 6-12</span>
+                            <span style="color: var(--color-supporting)"><i class="fa-solid fa-check me-1"></i> Full
+                                Uniform</span>
+                        </div>
+                        <a href="school-details.html" class="btn btn-secondary w-100 mt-auto">View Uniform</a>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4 animate-ready delay-300">
+                    <div class="premium-card h-100 p-4 text-center">
+                        <div class="mb-3 d-flex justify-content-center">
+                            <div class="icon-circle">
+                                <i class="fa-solid fa-building-columns fs-3" style="color: var(--color-primary);"></i>
+                            </div>
+                        </div>
+                        <h4 class="mb-1">Wellington Prep</h4>
+                        <p class="small text-muted mb-3"><i class="fa-solid fa-location-dot me-1"></i> Birmingham, UK
+                        </p>
+                        <div class="d-flex justify-content-between mb-4 small">
+                            <span>Pre-K to 5</span>
+                            <span style="color: var(--color-supporting)"><i class="fa-solid fa-check me-1"></i> Partial
+                                Uniform</span>
+                        </div>
+                        <a href="school-details.html" class="btn btn-secondary w-100 mt-auto">View Uniform</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Shop By Category -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Everything For The School Year.</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-12 col-md-4 col-lg-2">
+                    <a href="uniforms.html" class="category-card">
+                        <div class="card-img-wrapper" style="height: 200px;">
+                            <img src="assets/images/uniform.jpg" alt="Daily Uniform">
+                        </div>
+                        <h3>Daily Uniform</h3>
+                    </a>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <a href="uniforms.html" class="category-card">
+                        <div class="card-img-wrapper" style="height: 200px;">
+                            <img src="assets/images/sportswear.jpg" alt="Sportswear">
+                        </div>
+                        <h3>Sportswear</h3>
+                    </a>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <a href="uniforms.html" class="category-card">
+                        <div class="card-img-wrapper" style="height: 200px;">
+                            <img src="assets/images/shoes.jpg" alt="School Shoes">
+                        </div>
+                        <h3>School Shoes</h3>
+                    </a>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <a href="uniforms.html" class="category-card">
+                        <div class="card-img-wrapper" style="height: 200px;">
+                            <img src="assets/images/socks.jpg" alt="Socks">
+                        </div>
+                        <h3>Socks</h3>
+                    </a>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <a href="uniforms.html" class="category-card">
+                        <div class="card-img-wrapper" style="height: 200px;">
+                            <img src="assets/images/bag.jpg" alt="School Bags">
+                        </div>
+                        <h3>School Bags</h3>
+                    </a>
+                </div>
+                <div class="col-12 col-md-4 col-lg-2">
+                    <a href="uniforms.html" class="category-card">
+                        <div class="card-img-wrapper" style="height: 200px;">
+                            <img src="assets/images/accesseries.jpg" alt="Accessories">
+                        </div>
+                        <h3>Accessories</h3>
+                    </a>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Shop By Age -->
+    <section class="section-padding position-relative" style="background-color: #233B5D !important;">
+        <div class="container position-relative z-1 text-white">
+            <div class="text-center mb-5 animate-ready">
+                <span class="text-accent fw-bold text-uppercase tracking-wider"
+                    style="color: var(--color-secondary-accent)">Phases</span>
+                <h2 class="display-6 fw-bold mt-2 text-white">Shop By Key Stage</h2>
+            </div>
+            <div class="row justify-content-center g-4 text-center">
+                <div class="col-12 col-lg-5 animate-ready">
+                    <div class="premium-card p-5 h-100 position-relative overflow-hidden group"
+                        style="background: rgba(255,255,255,0.1) !important; border: 1px solid rgba(255,255,255,0.2) !important;">
+                        <i class="fa-solid fa-child-reaching fs-1 mb-4"
+                            style="color: var(--color-secondary-accent);"></i>
+                        <h3 class="h4 fw-bold text-white mb-2">Primary School</h3>
+                        <p class="opacity-75 mb-4 text-white">Ages 4 - 11</p>
+                        <a href="uniforms.html" class="btn btn-outline-light px-4">Shop Primary</a>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-5 animate-ready delay-100">
+                    <div class="premium-card p-5 h-100 position-relative overflow-hidden group"
+                        style="background: rgba(255,255,255,0.1) !important; border: 1px solid rgba(255,255,255,0.2) !important;">
+                        <i class="fa-solid fa-user-graduate fs-1 mb-4"
+                            style="color: var(--color-secondary-accent);"></i>
+                        <h3 class="h4 fw-bold text-white mb-2">Secondary School</h3>
+                        <p class="opacity-75 mb-4 text-white">Ages 11 - 16+</p>
+                        <a href="uniforms.html" class="btn btn-outline-light px-4">Shop Secondary</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Testimonials -->
+    <section class="section-padding bg-secondary-section">
+        <div class="container">
+            <div class="text-center mb-5 animate-ready">
+                <span class="text-accent fw-bold text-uppercase tracking-wider"
+                    style="color: var(--color-primary-accent)">Reviews</span>
+                <h2 class="display-6 fw-bold mt-2">Trusted By Parents</h2>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-lg-4 animate-ready">
+                    <div class="premium-card p-4 p-md-5 h-100 d-flex flex-column text-center bg-white shadow-sm">
+                        <div class="text-warning mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-muted fst-italic flex-grow-1">"The built-in school portal makes finding my
+                            daughter's approved uniform so easy. The blazers are fantastic quality and wash really
+                            well."</p>
+                        <h5 class="fw-bold mb-0 mt-3 text-dark">— Emma T.</h5>
+                        <p class="small text-muted mb-0">Parent at St. Mary's</p>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4 animate-ready delay-100">
+                    <div class="premium-card p-4 p-md-5 h-100 d-flex flex-column text-center bg-white shadow-sm">
+                        <div class="text-warning mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-muted fst-italic flex-grow-1">"Finally, a uniform supplier that gets sizing
+                            right! The adjustable waist trousers mean we get an extra term out of them before needing to
+                            size up."</p>
+                        <h5 class="fw-bold mb-0 mt-3 text-dark">— James L.</h5>
+                        <p class="small text-muted mb-0">Parent at Oakridge</p>
+                    </div>
+                </div>
+                <div class="col-12 col-lg-4 animate-ready delay-200">
+                    <div class="premium-card p-4 p-md-5 h-100 d-flex flex-column text-center bg-white shadow-sm">
+                        <div class="text-warning mb-3">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-muted fst-italic flex-grow-1">"Next day delivery right before term started saved
+                            us completely. We also love that a portion of our purchase goes back to fund the school."
+                        </p>
+                        <h5 class="fw-bold mb-0 mt-3 text-dark">— Chloe S.</h5>
+                        <p class="small text-muted mb-0">Parent at Wellington</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="section-padding bg-secondary-section text-center">
+        <div class="container">
+            <h2 class="mb-4">Start The School Year Ready.</h2>
+            <div class="d-flex justify-content-center gap-3 flex-wrap">
+                <a href="uniforms.html" class="btn btn-primary">Shop Uniforms</a>
+                <a href="register.html" class="btn btn-secondary">Sign Up</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center fw-bold mb-3" style="color: #FFF; font-size: 24px;"
+                        href="index.html">
+                        <i class="fa-solid fa-shield-halved me-2 text-accent"
+                            style="color: var(--color-secondary-accent)"></i>
+                        SchoolReady
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7)">The premium home for schoolwear. Making school prep simpler
+                        for parents and schools.</p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1 col-md-4">
+                    <h5>Shop</h5>
+                    <a href="schools.html">Schools</a>
+                    <a href="uniforms.html">Uniforms</a>
+                    <a href="collections.html">Collections</a>
+                    <a href="size-guide.html">Size Guide</a>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Parents</h5>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Size Help</a>
+                    <a href="#">Care Guide</a>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Schools</h5>
+                    <a href="bulk-orders.html">Bulk Orders</a>
+                    <a href="#">Partnerships</a>
+                    <a href="#">School Enquiries</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 SchoolReady. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

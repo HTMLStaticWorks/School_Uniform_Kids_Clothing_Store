@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uniforms - SchoolReady</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    <style>
+        /* Dark Mode Fixes */
+        [data-theme="dark"] body,
+        [data-theme="dark"] p,
+        [data-theme="dark"] h1,
+        [data-theme="dark"] h2,
+        [data-theme="dark"] h3,
+        [data-theme="dark"] h4,
+        [data-theme="dark"] h5,
+        [data-theme="dark"] h6,
+        [data-theme="dark"] label,
+        [data-theme="dark"] span:not(.badge),
+        [data-theme="dark"] .text-muted {
+            color: #ffffff !important;
+        }
+
+        [data-theme="dark"] .bg-light,
+        [data-theme="dark"] .bg-white,
+        [data-theme="dark"] .premium-card {
+            background-color: var(--bg-card) !important;
+            border-color: var(--border-color) !important;
+        }
+
+        [data-theme="dark"] .bg-light h4,
+        [data-theme="dark"] .bg-light p,
+        [data-theme="dark"] .bg-white h3,
+        [data-theme="dark"] .bg-white p {
+            color: #fff !important;
+        }
+
+        .text-primary {
+            color: var(--color-primary) !important;
+        }
+
+        .btn-outline-primary {
+            border-color: var(--color-primary) !important;
+            color: var(--color-primary) !important;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--color-primary) !important;
+            color: #fff !important;
+        }
+    </style>
+</head>
+
+<body class="theme-yellow">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold"
+                style="color: var(--color-primary); font-size: 24px;" href="index.html">
+                <i class="fa-solid fa-shield-halved me-2 text-accent" style="color: var(--color-secondary-accent)"></i>
+                SchoolReady
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schools.html">Schools</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="uniforms.html">Uniforms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="size-guide.html">Size Guide</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bulk-orders.html">Bulk Orders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="cart.html" class="nav-link position-relative">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                            style="font-size: 10px;">2</span>
+                    </a>
+                    <a href="#" id="themeToggle" class="nav-link"><i class="fa-solid fa-moon"></i></a>
+                    <a href="#" id="rtlToggle" class="nav-link fw-bold">RTL</a>
+                    <a href="register.html" class="btn btn-primary btn-sm ms-2"
+                        style="height: 40px; padding: 0 20px;">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="position-relative"
+        style="background: url('assets/images/uniform-hero.jpg') center top/cover no-repeat; padding: 200px 0;">
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(35, 59, 93, 0.8);"></div>
+        <div class="container position-relative text-white text-center animate-ready">
+            <h1 class="display-4 fw-bold text-white mb-3">Our Uniforms</h1>
+            <p class="fs-5 mb-0 mx-auto" style="color: rgba(255,255,255,0.9); max-width: 600px;">Explore our
+                comprehensive range of high-quality, durable schoolwear designed for everyday comfort.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="container">
+                <div class="text-center mb-5 pb-4 animate-ready">
+                    <span class="text-accent fw-bold text-uppercase tracking-wider"
+                        style="color: var(--color-primary-accent)">Collections</span>
+                    <h2 class="display-5 fw-bold mt-2">Dressed For Success</h2>
+                    <p class="fs-5 text-muted mx-auto mt-3" style="max-width: 600px;">Browse our full range of durable,
+                        comfortable, and stylish schoolwear.</p>
+                </div>
+
+                <div class="row g-4 mb-5 pb-5">
+                    <!-- Catalog Item 1 -->
+                    <div class="col-md-6 col-lg-3 animate-ready">
+                        <a href="#" class="text-decoration-none">
+                            <div class="premium-card h-100 overflow-hidden border-0" style="transition: all 0.3s ease;">
+                                <div style="height: 300px; overflow: hidden; position: relative;">
+                                    <img src="assets/images/collection1.jpg" class="img-fluid w-100 h-100 catalog-img"
+                                        style="object-fit: cover; transition: transform 0.5s;" alt="Daily Wear">
+                                    <div
+                                        class="position-absolute top-0 start-0 m-3 badge bg-primary text-uppercase tracking-wider">
+                                        Essentials</div>
+                                </div>
+                                <div class="p-4 text-center bg-white">
+                                    <h3 class="h5 fw-bold mb-2 text-dark">Daily Wear</h3>
+                                    <p class="text-muted small mb-0">Shirts, Trousers & Skirts</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Catalog Item 2 -->
+                    <div class="col-md-6 col-lg-3 animate-ready delay-100">
+                        <a href="#" class="text-decoration-none">
+                            <div class="premium-card h-100 overflow-hidden border-0" style="transition: all 0.3s ease;">
+                                <div style="height: 300px; overflow: hidden; position: relative;">
+                                    <img src="assets/images/collection2.jpg" class="img-fluid w-100 h-100 catalog-img"
+                                        style="object-fit: cover; transition: transform 0.5s;" alt="Sportswear">
+                                    <div
+                                        class="position-absolute top-0 start-0 m-3 badge bg-primary text-uppercase tracking-wider">
+                                        Athletics</div>
+                                </div>
+                                <div class="p-4 text-center bg-white">
+                                    <h3 class="h5 fw-bold mb-2 text-dark">Sportswear & PE Kits</h3>
+                                    <p class="text-muted small mb-0">Performance & Breathability</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Catalog Item 3 -->
+                    <div class="col-md-6 col-lg-3 animate-ready delay-200">
+                        <a href="#" class="text-decoration-none">
+                            <div class="premium-card h-100 overflow-hidden border-0" style="transition: all 0.3s ease;">
+                                <div style="height: 300px; overflow: hidden; position: relative;">
+                                    <img src="assets/images/collection3.jpg" class="img-fluid w-100 h-100 catalog-img"
+                                        style="object-fit: cover; transition: transform 0.5s;" alt="Outerwear">
+                                    <div
+                                        class="position-absolute top-0 start-0 m-3 badge bg-primary text-uppercase tracking-wider">
+                                        Seasonal</div>
+                                </div>
+                                <div class="p-4 text-center bg-white">
+                                    <h3 class="h5 fw-bold mb-2 text-dark">Outerwear</h3>
+                                    <p class="text-muted small mb-0">Coats, Fleeces & Jackets</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- Catalog Item 4 -->
+                    <div class="col-md-6 col-lg-3 animate-ready delay-300">
+                        <a href="#" class="text-decoration-none">
+                            <div class="premium-card h-100 overflow-hidden border-0" style="transition: all 0.3s ease;">
+                                <div style="height: 300px; overflow: hidden; position: relative;">
+                                    <img src="assets/images/collection4.jpg" class="img-fluid w-100 h-100 catalog-img"
+                                        style="object-fit: cover; transition: transform 0.5s;" alt="Accessories">
+                                    <div
+                                        class="position-absolute top-0 start-0 m-3 badge bg-primary text-uppercase tracking-wider">
+                                        Add-ons</div>
+                                </div>
+                                <div class="p-4 text-center bg-white">
+                                    <h3 class="h5 fw-bold mb-2 text-dark">Accessories</h3>
+                                    <p class="text-muted small mb-0">Bags, Ties & Hats</p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Featured / Best Sellers Section -->
+                <div class="mb-5 pb-5 animate-ready">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div>
+                            <span class="text-accent fw-bold text-uppercase tracking-wider"
+                                style="color: var(--color-primary-accent)">Popular</span>
+                            <h2 class="display-6 fw-bold mt-2 mb-0">Featured Essentials</h2>
+                        </div>
+                        <a href="#" class="btn btn-primary d-none d-md-inline-flex">View All Favorites</a>
+                    </div>
+
+                    <div class="row g-4 text-center">
+                        <!-- Product 1 -->
+                        <div class="col-12 col-lg-4">
+                            <div class="premium-card p-3 h-100 hover-lift text-start"
+                                style="transition: transform 0.3s ease;">
+                                <div class="bg-light rounded mb-3 position-relative"
+                                    style="height: 250px; overflow: hidden;">
+                                    <img src="assets/images/feature1.jpg" class="img-fluid w-100 h-100"
+                                        style="object-fit: cover;" alt="Polo Shirt">
+                                    <span class="badge bg-danger position-absolute top-0 start-0 m-2">Best Seller</span>
+                                </div>
+                                <h4 class="h6 fw-bold mb-1">Unisex Short Sleeve Polo</h4>
+                                <p class="text-muted small mb-2">Available in 8 colours</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold fs-5 text-primary">From £8.99</span>
+                                    <button class="btn btn-sm btn-primary rounded-circle"
+                                        style="width: 35px; height: 35px; display: inline-flex; justify-content: center; align-items: center; padding: 0;"><i
+                                            class="fa-solid fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 2 -->
+                        <div class="col-12 col-lg-4">
+                            <div class="premium-card p-3 h-100 hover-lift text-start"
+                                style="transition: transform 0.3s ease;">
+                                <div class="bg-light rounded mb-3 position-relative"
+                                    style="height: 250px; overflow: hidden;">
+                                    <img src="assets/images/feature2.jpg" class="img-fluid w-100 h-100"
+                                        style="object-fit: cover;" alt="Trousers">
+                                </div>
+                                <h4 class="h6 fw-bold mb-1">Adjustable Waist Trousers</h4>
+                                <p class="text-muted small mb-2">Teflon EcoElite™ Finish</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold fs-5 text-primary">From £12.50</span>
+                                    <button class="btn btn-sm btn-primary rounded-circle"
+                                        style="width: 35px; height: 35px; display: inline-flex; justify-content: center; align-items: center; padding: 0;"><i
+                                            class="fa-solid fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Product 3 -->
+                        <div class="col-12 col-lg-4">
+                            <div class="premium-card p-3 h-100 hover-lift text-start"
+                                style="transition: transform 0.3s ease;">
+                                <div class="bg-light rounded mb-3 position-relative"
+                                    style="height: 250px; overflow: hidden;">
+                                    <img src="assets/images/feature3.jpg" class="img-fluid w-100 h-100"
+                                        style="object-fit: cover;" alt="Jumper">
+                                </div>
+                                <h4 class="h6 fw-bold mb-1">V-Neck Cotton Blend Jumper</h4>
+                                <p class="text-muted small mb-2">Anti-pill technology</p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <span class="fw-bold fs-5 text-primary">From £14.99</span>
+                                    <button class="btn btn-sm btn-primary rounded-circle"
+                                        style="width: 35px; height: 35px; display: inline-flex; justify-content: center; align-items: center; padding: 0;"><i
+                                            class="fa-solid fa-plus"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Care Instructions Section -->
+                <div class="row align-items-center mb-5 pb-5 animate-ready">
+                    <div class="col-lg-5 mb-4 mb-lg-0">
+                        <span class="text-accent fw-bold text-uppercase tracking-wider"
+                            style="color: var(--color-primary-accent)">Maintenance</span>
+                        <h2 class="display-6 fw-bold mt-2 mb-4">Built To Last</h2>
+                        <p class="text-muted mb-4">Our uniforms are designed to withstand the rigors of the playground
+                            and the washing machine. Follow these simple tips to keep them looking fresh all year.</p>
+                        <a href="#" class="btn btn-primary">Read Full Care Guide</a>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1">
+                        <div class="row g-4">
+                            <div class="col-6">
+                                <div class="p-4 bg-light rounded text-center border">
+                                    <i class="fa-solid fa-temperature-arrow-down fs-2 text-primary mb-3"></i>
+                                    <h4 class="h6 fw-bold">Wash at 30°C</h4>
+                                    <p class="small text-muted mb-0">Better for the environment and preserves fabric
+                                        color.</p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-4 bg-light rounded text-center border">
+                                    <i class="fa-solid fa-shirt fs-2 text-primary mb-3"></i>
+                                    <h4 class="h6 fw-bold">Wash Inside Out</h4>
+                                    <p class="small text-muted mb-0">Protects badges and reduces pilling on knitwear.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-4 bg-light rounded text-center border">
+                                    <i class="fa-solid fa-ban fs-2 text-primary mb-3"></i>
+                                    <h4 class="h6 fw-bold">No Tumble Dry</h4>
+                                    <p class="small text-muted mb-0">Air dry when possible to maintain garment shape.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="col-6">
+                                <div class="p-4 bg-light rounded text-center border">
+                                    <i class="fa-solid fa-tags fs-2 text-primary mb-3"></i>
+                                    <h4 class="h6 fw-bold">Name Tags</h4>
+                                    <p class="small text-muted mb-0">Use our integrated label spaces to prevent lost
+                                        items.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional feature block to replace the heavy text -->
+                <div class="premium-card p-4 p-md-5 animate-ready"
+                    style="background: url('https://images.unsplash.com/photo-1503676382389-4809596d5290?q=80&w=2076&auto=format&fit=crop') center/cover; position: relative;">
+                    <div class="position-absolute top-0 start-0 w-100 h-100"
+                        style="background: rgba(35, 59, 93, 0.85); border-radius: var(--border-radius-xl);"></div>
+                    <div class="row align-items-center position-relative text-white z-1">
+                        <div class="col-lg-7 mb-4 mb-lg-0">
+                            <h2 class="display-6 fw-bold mb-3 text-white">Shop By School</h2>
+                            <p class="fs-5 opacity-75 mb-4 text-white">Ensure 100% compliance with your school's uniform
+                                policy by shopping directly through your school's dedicated portal.</p>
+                            <ul class="list-unstyled mb-0 d-flex flex-wrap gap-3">
+                                <li class="text-white"><i class="fa-solid fa-check text-accent me-2"></i> Guaranteed
+                                    Approved Items</li>
+                                <li class="text-white"><i class="fa-solid fa-check text-accent me-2"></i> Custom Badges
+                                    Pre-applied</li>
+                                <li class="text-white"><i class="fa-solid fa-check text-accent me-2"></i> Supports
+                                    School Rebate Programs</li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-5 text-center text-lg-end">
+                            <a href="schools.html" class="btn btn-lg fw-bold"
+                                style="background: var(--color-secondary-accent); color: #10151B; padding: 15px 30px;">Find
+                                Your School <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <style>
+                    .catalog-img:hover {
+                        transform: scale(1.05);
+                    }
+
+                    .premium-card:hover {
+                        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15) !important;
+                    }
+                </style>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center fw-bold mb-3" style="color: #FFF; font-size: 24px;"
+                        href="index.html">
+                        <i class="fa-solid fa-shield-halved me-2 text-accent"
+                            style="color: var(--color-secondary-accent)"></i>
+                        SchoolReady
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7)">The premium home for schoolwear. Making school prep simpler
+                        for parents and schools.</p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1 col-md-4">
+                    <h5>Shop</h5>
+                    <a href="schools.html">Schools</a>
+                    <a href="uniforms.html">Uniforms</a>
+                    <a href="collections.html">Collections</a>
+                    <a href="size-guide.html">Size Guide</a>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Parents</h5>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Size Help</a>
+                    <a href="#">Care Guide</a>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Schools</h5>
+                    <a href="bulk-orders.html">Bulk Orders</a>
+                    <a href="#">Partnerships</a>
+                    <a href="#">School Enquiries</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 SchoolReady. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

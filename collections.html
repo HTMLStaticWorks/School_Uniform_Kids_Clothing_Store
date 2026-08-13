@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - SchoolReady</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    
+    <style>
+        .collection-card {
+            position: relative;
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            display: block;
+            height: 400px;
+        }
+        .collection-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+        .collection-card:hover img {
+            transform: scale(1.05);
+        }
+        .collection-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(29, 39, 51, 0.8) 0%, transparent 50%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: var(--spacing-lg);
+            color: #fff;
+        }
+        .collection-card h3 {
+            color: #fff;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand fw-bold" style="color: var(--color-primary); font-size: 24px;" href="index.html">SchoolReady</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="collections.html">Collections</a></li>
+                    <li class="nav-item"><a class="nav-link" href="uniforms.html">Uniforms</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" id="themeToggle" class="nav-link"><i class="fa-solid fa-moon"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5 animate-ready">
+                <h1>Curated Collections</h1>
+                <p class="fs-5 text-muted">Shop by season, activity or essential packs.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Collection 1 -->
+                <div class="col-md-6 animate-ready delay-100">
+                    <a href="uniforms.html" class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1503919545889-aef636e10ad4?q=80&w=1974&auto=format&fit=crop" alt="Back To School">
+                        <div class="collection-overlay">
+                            <h3>Back To School</h3>
+                            <p class="mb-3">Everything needed for day one.</p>
+                            <span class="btn btn-secondary" style="color: #fff; border-color: #fff; width: fit-content;">Shop Collection</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- Collection 2 -->
+                <div class="col-md-6 animate-ready delay-200">
+                    <a href="uniforms.html" class="collection-card">
+                        <img src="https://images.unsplash.com/photo-1515523110800-9415d13b84a8?q=80&w=1974&auto=format&fit=crop" alt="Sports Day">
+                        <div class="collection-overlay">
+                            <h3>Sports Day</h3>
+                            <p class="mb-3">Performance PE kits & accessories.</p>
+                            <span class="btn btn-secondary" style="color: #fff; border-color: #fff; width: fit-content;">Shop Collection</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- Collection 3 -->
+                <div class="col-lg-4 col-md-6 animate-ready delay-300">
+                    <a href="uniforms.html" class="collection-card" style="height: 300px;">
+                        <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?q=80&w=1974&auto=format&fit=crop" alt="Footwear">
+                        <div class="collection-overlay">
+                            <h3>Footwear</h3>
+                            <p class="mb-0">Durable leather school shoes.</p>
+                        </div>
+                    </a>
+                </div>
+                <!-- Collection 4 -->
+                <div class="col-lg-4 col-md-6 animate-ready delay-300">
+                    <a href="uniforms.html" class="collection-card" style="height: 300px;">
+                        <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=1972&auto=format&fit=crop" alt="Winter Warmers">
+                        <div class="collection-overlay">
+                            <h3>Winter Warmers</h3>
+                            <p class="mb-0">Coats, jumpers & accessories.</p>
+                        </div>
+                    </a>
+                </div>
+                <!-- Collection 5 -->
+                <div class="col-lg-4 col-md-6 animate-ready delay-300">
+                    <a href="uniforms.html" class="collection-card" style="height: 300px;">
+                        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=1974&auto=format&fit=crop" alt="School Bags">
+                        <div class="collection-overlay">
+                            <h3>Premium Bags</h3>
+                            <p class="mb-0">Ergonomic backpacks & satchels.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

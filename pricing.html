@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulk Pricing - SchoolReady</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold" style="color: var(--color-primary); font-size: 24px;" href="index.html">
+                <i class="fa-solid fa-shield-halved me-2 text-accent" style="color: var(--color-secondary-accent)"></i> 
+                SchoolReady
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schools.html">Schools</a></li>
+                    <li class="nav-item"><a class="nav-link" href="uniforms.html">Uniforms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="size-guide.html">Size Guide</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bulk-orders.html">Bulk Orders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="cart.html" class="nav-link position-relative">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" style="font-size: 10px;">2</span>
+                    </a>
+                    <a href="#" id="themeToggle" class="nav-link"><i class="fa-solid fa-moon"></i></a>
+                    <a href="#" id="rtlToggle" class="nav-link fw-bold">RTL</a>
+                    <a href="register.html" class="btn btn-primary btn-sm ms-2" style="height: 40px; padding: 0 20px;">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5 animate-ready">
+                <h1>School Partnership Pricing</h1>
+                <p class="fs-5 text-muted">Transparent volume-based pricing for schools and parent associations.</p>
+            </div>
+            
+            <div class="premium-card p-0 overflow-hidden animate-ready delay-100">
+                <div class="table-responsive">
+                    <table class="table mb-0 text-center align-middle">
+                        <thead style="background-color: var(--bg-secondary);">
+                            <tr>
+                                <th class="p-4 border-0">Tier</th>
+                                <th class="p-4 border-0">Volume / Students</th>
+                                <th class="p-4 border-0">Discount</th>
+                                <th class="p-4 border-0">Customization</th>
+                                <th class="p-4 border-0">Delivery</th>
+                                <th class="p-4 border-0">Support</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="p-4 fw-bold">Individual</td>
+                                <td class="p-4 text-muted">1 - 20 items</td>
+                                <td class="p-4">Standard Price</td>
+                                <td class="p-4 text-muted">-</td>
+                                <td class="p-4 text-muted">Standard (£4.95)</td>
+                                <td class="p-4 text-muted">Standard</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 fw-bold" style="color: var(--color-secondary-accent);">Bronze Group</td>
+                                <td class="p-4 text-muted">21 - 100 items</td>
+                                <td class="p-4 fw-bold">10% Off</td>
+                                <td class="p-4 text-muted">Basic Badging</td>
+                                <td class="p-4 text-muted">Free Group Delivery</td>
+                                <td class="p-4 text-muted">Priority Email</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 fw-bold" style="color: var(--color-supporting);">Silver School</td>
+                                <td class="p-4 text-muted">101 - 500 items</td>
+                                <td class="p-4 fw-bold">15% Off</td>
+                                <td class="p-4 text-muted">Full Badging & Custom Colors</td>
+                                <td class="p-4 text-muted">Scheduled Term Drops</td>
+                                <td class="p-4 text-muted">Dedicated Agent</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 fw-bold" style="color: var(--color-primary);">Gold Partner</td>
+                                <td class="p-4 text-muted">500+ items</td>
+                                <td class="p-4 fw-bold">20% Off</td>
+                                <td class="p-4 text-muted">Bespoke Uniform Design</td>
+                                <td class="p-4 text-muted">Direct to Parent Fulfillment</td>
+                                <td class="p-4 text-muted">24/7 Account Manager</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <a href="bulk-orders.html" class="btn btn-primary">Enquire About Pricing</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

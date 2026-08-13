@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - SchoolReady</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+<body style="background-color: var(--bg-secondary); min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; padding: var(--spacing-xl) 0;">
+    
+    <div class="position-absolute top-0 end-0 p-4 d-flex gap-2">
+        <a href="#" id="themeToggle" class="nav-link text-decoration-none d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; border: 1px solid var(--border-color); border-radius: 8px; color: var(--color-primary)"><i class="fa-solid fa-moon"></i></a>
+        <a href="#" id="rtlToggle" class="nav-link fw-bold text-decoration-none d-flex align-items-center justify-content-center" style="width: 40px; height: 40px; border: 1px solid var(--border-color); border-radius: 8px; color: var(--color-primary)">RTL</a>
+    </div>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-10 col-lg-6">
+                
+                <div class="premium-card p-4 p-md-5 animate-ready">
+                    <div class="text-center mb-4">
+                        <a href="index.html" class="text-decoration-none fw-bold d-inline-flex align-items-center justify-content-center" style="color: var(--color-primary); font-size: 28px;">
+                            <i class="fa-solid fa-shield-halved me-2 text-accent" style="color: var(--color-secondary-accent)"></i> 
+                            SchoolReady
+                        </a>
+                    </div>
+                    <h2 class="h5 mb-4 text-center">Create Account</h2>
+                    
+                    <form class="row g-3">
+                        <div class="col-12">
+                            <label class="form-label small text-muted">Parent/Guardian Name</label>
+                            <input type="text" class="form-control" style="height: 48px; border-color: var(--border-color);" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small text-muted">Email Address</label>
+                            <input type="email" class="form-control" style="height: 48px; border-color: var(--border-color);" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small text-muted">Phone Number</label>
+                            <input type="tel" class="form-control" style="height: 48px; border-color: var(--border-color);">
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small text-muted">Password</label>
+                            <div class="input-group" style="border: 1px solid var(--border-color); border-radius: 4px; overflow: hidden; background: #fff;">
+                                <input type="password" class="form-control border-0" style="height: 46px; box-shadow: none;" required id="regPassword">
+                                <button class="btn border-0 toggle-password" type="button" style="background-color: transparent; color: var(--text-secondary); box-shadow: none;" onclick="togglePassword('regPassword')">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label small text-muted">Confirm Password</label>
+                            <div class="input-group" style="border: 1px solid var(--border-color); border-radius: 4px; overflow: hidden; background: #fff;">
+                                <input type="password" class="form-control border-0" style="height: 46px; box-shadow: none;" required id="regConfirmPassword">
+                                <button class="btn border-0 toggle-password" type="button" style="background-color: transparent; color: var(--text-secondary); box-shadow: none;" onclick="togglePassword('regConfirmPassword')">
+                                    <i class="fa-regular fa-eye"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="col-12 mt-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" value="" id="agreeTerms" required>
+                                <label class="form-check-label small text-muted" for="agreeTerms">
+                                    I agree to the <a href="#" class="text-decoration-none hover-underline" style="color: var(--color-primary);">Terms and Conditions</a>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="col-12 mt-4">
+                            <button type="submit" class="btn btn-primary w-100">Create Account</button>
+                        </div>
+                    </form>
+                    <div class="text-center mt-4 mb-3">
+                        <span class="small text-muted">Or continue with</span>
+                    </div>
+                    <div class="d-flex gap-2 justify-content-center mb-4">
+                        <button class="btn w-50 py-2 d-flex align-items-center justify-content-center gap-2" style="border: 1px solid #ced4da; background-color: #fff; color: var(--text-dark);">
+                            <i class="fa-brands fa-google text-danger"></i> Google
+                        </button>
+                        <button class="btn w-50 py-2 d-flex align-items-center justify-content-center gap-2" style="border: 1px solid #ced4da; background-color: #fff; color: var(--text-dark);">
+                            <i class="fa-brands fa-apple fs-5"></i> Apple
+                        </button>
+                    </div>
+                    
+                    <div class="text-center">
+                        <span class="small text-muted">Already have an account? <a href="login.html" class="text-decoration-none hover-underline" style="color: var(--color-primary); font-weight: 600;">Sign In</a></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        function togglePassword(inputId) {
+            const input = document.getElementById(inputId);
+            const icon = input.nextElementSibling.querySelector('i');
+            if (input.type === 'password') {
+                input.type = 'text';
+                icon.classList.remove('fa-eye');
+                icon.classList.add('fa-eye-slash');
+            } else {
+                input.type = 'password';
+                icon.classList.remove('fa-eye-slash');
+                icon.classList.add('fa-eye');
+            }
+        }
+    </script>
+</body>
+</html>

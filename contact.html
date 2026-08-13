@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SchoolReady</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    <style>
+        .contact-social a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--bg-secondary);
+            color: var(--color-primary);
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+
+        .contact-social a:hover {
+            background-color: var(--color-primary);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        /* Dark Mode Form Adjustments */
+        [data-theme="dark"] .form-control,
+        [data-theme="dark"] .form-select {
+            background-color: var(--bg-primary);
+            color: #fff;
+        }
+
+        [data-theme="dark"] .form-control::placeholder {
+            color: #a3aab3;
+        }
+
+        [data-theme="dark"] .form-select option {
+            background-color: var(--bg-primary);
+            color: #fff;
+        }
+
+        [data-theme="dark"] .form-select {
+            background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23ffffff' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold"
+                style="color: var(--color-primary); font-size: 24px;" href="index.html">
+                <i class="fa-solid fa-shield-halved me-2 text-accent" style="color: var(--color-secondary-accent)"></i>
+                SchoolReady
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="collapse"
+                data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="schools.html">Schools</a></li>
+                    <li class="nav-item"><a class="nav-link" href="uniforms.html">Uniforms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="size-guide.html">Size Guide</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bulk-orders.html">Bulk Orders</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="cart.html" class="nav-link position-relative">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                            style="font-size: 10px;">2</span>
+                    </a>
+                    <a href="#" id="themeToggle" class="nav-link"><i class="fa-solid fa-moon"></i></a>
+                    <a href="#" id="rtlToggle" class="nav-link fw-bold">RTL</a>
+                    <a href="register.html" class="btn btn-primary btn-sm ms-2"
+                        style="height: 40px; padding: 0 20px;">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="position-relative"
+        style="background: url('assets/images/contact-hero.jpg') center top/cover no-repeat; padding: 200px 0;">
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(35, 59, 93, 0.8);"></div>
+        <div class="container position-relative text-white text-center animate-ready">
+            <h1 class="display-4 fw-bold text-white mb-3">Contact Us</h1>
+            <p class="fs-5 mb-0" style="color: rgba(255,255,255,0.9);">Need Help Finding The Right Uniform? We're here
+                to help parents, guardians and schools.</p>
+        </div>
+    </section>
+
+    <section class="section-padding bg-secondary-section">
+        <div class="container">
+
+            <div class="row g-5">
+                <div class="col-lg-5 animate-ready delay-100">
+                    <div class="premium-card h-100 p-4 p-md-5">
+                        <h3 class="h4 mb-4">Get In Touch</h3>
+
+                        <div class="mb-4">
+                            <h5 class="h6 text-muted mb-1">Customer Support</h5>
+                            <p class="fw-bold mb-0">support@schoolready.com</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5 class="h6 text-muted mb-1">School Partnerships</h5>
+                            <p class="fw-bold mb-0">schools@schoolready.com</p>
+                        </div>
+                        <div class="mb-4">
+                            <h5 class="h6 text-muted mb-1">Phone (Mon-Fri, 9am-5pm)</h5>
+                            <p class="fw-bold mb-0">+44 (0) 20 7123 4567</p>
+                        </div>
+
+                        <div class="mt-5 pt-4 border-top">
+                            <h5 class="h6 text-muted mb-3">Follow Us</h5>
+                            <div class="contact-social d-flex gap-2">
+                                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 animate-ready delay-200">
+                    <div class="premium-card p-4 p-md-5">
+                        <form class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label small">Name</label>
+                                <input type="text" class="form-control"
+                                    style="height: 52px; border-color: var(--border-color);" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small">Email</label>
+                                <input type="email" class="form-control"
+                                    style="height: 52px; border-color: var(--border-color);" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small">School (Optional)</label>
+                                <input type="text" class="form-control"
+                                    style="height: 52px; border-color: var(--border-color);">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label small">Enquiry Type</label>
+                                <select class="form-select" style="height: 52px; border-color: var(--border-color);">
+                                    <option>Size & Fit Help</option>
+                                    <option>Order Status</option>
+                                    <option>Returns</option>
+                                    <option>General Enquiry</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label small">Message</label>
+                                <textarea class="form-control" rows="5" style="border-color: var(--border-color);"
+                                    required></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary w-100">Send Enquiry</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Map Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="premium-card p-2 p-md-3 overflow-hidden animate-ready">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d158858.18237072596!2d-0.10159865000000001!3d51.52864165!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47d8a00baf21de75%3A0x52963a5addd52a99!2sLondon%2C%20UK!5e0!3m2!1sen!2sus!4v1714407857245!5m2!1sen!2sus"
+                    width="100%" height="450" style="border:0; border-radius: var(--border-radius-md);"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center fw-bold mb-3" style="color: #FFF; font-size: 24px;"
+                        href="index.html">
+                        <i class="fa-solid fa-shield-halved me-2 text-accent"
+                            style="color: var(--color-secondary-accent)"></i>
+                        SchoolReady
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7)">The premium home for schoolwear. Making school prep simpler
+                        for parents and schools.</p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1 col-md-4">
+                    <h5>Shop</h5>
+                    <a href="schools.html">Schools</a>
+                    <a href="uniforms.html">Uniforms</a>
+                    <a href="collections.html">Collections</a>
+                    <a href="size-guide.html">Size Guide</a>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Parents</h5>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Size Help</a>
+                    <a href="#">Care Guide</a>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Schools</h5>
+                    <a href="bulk-orders.html">Bulk Orders</a>
+                    <a href="#">Partnerships</a>
+                    <a href="#">School Enquiries</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 SchoolReady. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

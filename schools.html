@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Your School - SchoolReady</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/dark-mode.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+    <style>
+        /* Dark Mode Fixes */
+        [data-theme="dark"] body,
+        [data-theme="dark"] p,
+        [data-theme="dark"] h1,
+        [data-theme="dark"] h2,
+        [data-theme="dark"] h3,
+        [data-theme="dark"] h4,
+        [data-theme="dark"] h5,
+        [data-theme="dark"] h6,
+        [data-theme="dark"] label,
+        [data-theme="dark"] span:not(.badge),
+        [data-theme="dark"] .text-muted {
+            color: #ffffff !important;
+        }
+
+        [data-theme="dark"] .bg-light,
+        [data-theme="dark"] .bg-white,
+        [data-theme="dark"] .premium-card {
+            background-color: var(--bg-card) !important;
+            border-color: var(--border-color) !important;
+        }
+
+        [data-theme="dark"] .bg-light h4,
+        [data-theme="dark"] .bg-light p,
+        [data-theme="dark"] .bg-white h3,
+        [data-theme="dark"] .bg-white p,
+        [data-theme="dark"] .premium-card h3,
+        [data-theme="dark"] .premium-card p {
+            color: #fff !important;
+        }
+    </style>
+</head>
+
+<body class="theme-yellow">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold"
+                style="color: var(--color-primary); font-size: 24px;" href="index.html">
+                <i class="fa-solid fa-shield-halved me-2 text-accent" style="color: var(--color-secondary-accent)"></i>
+                SchoolReady
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="home-2.html">Home 2</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="schools.html">Schools</a></li>
+                    <li class="nav-item"><a class="nav-link" href="uniforms.html">Uniforms</a></li>
+                    <li class="nav-item"><a class="nav-link" href="size-guide.html">Size Guide</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bulk-orders.html">Bulk Orders</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#" class="nav-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <a href="cart.html" class="nav-link position-relative">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                            style="font-size: 10px;">2</span>
+                    </a>
+                    <a href="#" id="themeToggle" class="nav-link"><i class="fa-solid fa-moon"></i></a>
+                    <a href="#" id="rtlToggle" class="nav-link fw-bold">RTL</a>
+                    <a href="register.html" class="btn btn-primary btn-sm ms-2"
+                        style="height: 40px; padding: 0 20px;">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="position-relative"
+        style="background: url('assets/images/schools-hero.jpg') center top/cover no-repeat; padding: 200px 0;">
+        <div class="position-absolute top-0 start-0 w-100 h-100" style="background: rgba(35, 59, 93, 0.8);"></div>
+        <div class="container position-relative text-white text-center animate-ready">
+            <h1 class="display-4 fw-bold text-white mb-3">Find Your School</h1>
+            <p class="fs-5 mb-0 mx-auto" style="color: rgba(255,255,255,0.9); max-width: 600px;">Search our directory of
+                partnered schools to easily shop for approved and compliant uniforms.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="container">
+                <div class="text-center mb-5 pb-4 animate-ready">
+                    <span class="text-accent fw-bold text-uppercase tracking-wider"
+                        style="color: var(--color-primary-accent)">Directory</span>
+                    <h2 class="display-5 fw-bold mt-2">Connecting Communities</h2>
+                    <p class="fs-5 text-muted mx-auto mt-3" style="max-width: 600px;">Search our directory of partnered
+                        schools to instantly view approved, compliant uniforms.</p>
+                </div>
+
+                <!-- Prominent Search Bar -->
+                <div class="row justify-content-center mb-5 animate-ready">
+                    <div class="col-lg-8">
+                        <div class="premium-card p-4 p-md-5 text-center"
+                            style="box-shadow: 0 20px 40px rgba(0,0,0,0.08);">
+                            <h3 class="h4 fw-bold mb-4">Find Your School Portal</h3>
+                            <form class="d-flex flex-column flex-md-row gap-3">
+                                <input type="text" class="form-control form-control-lg"
+                                    placeholder="Enter School Name or Postcode..."
+                                    style="height: 60px; border-color: var(--border-color); box-shadow: none;">
+                                <button type="button" class="btn btn-primary px-5 fw-bold text-uppercase tracking-wider"
+                                    style="height: 60px;">Search</button>
+                            </form>
+                            <p class="small text-muted mt-3 mb-0">Popular searches: <a href="#"
+                                    class="text-primary text-decoration-none">St. Mary's</a>, <a href="#"
+                                    class="text-primary text-decoration-none">Oakridge Academy</a>, <a href="#"
+                                    class="text-primary text-decoration-none">Wellington High</a></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- School Directory Grid -->
+                <div class="row g-4 mb-5 pb-5 justify-content-center">
+                    <!-- School Card 1 -->
+                    <div class="col-md-6 col-lg-4 animate-ready">
+                        <div class="premium-card p-4 text-center h-100 hover-lift">
+                            <div class="bg-light rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4"
+                                style="width: 100px; height: 100px; border: 1px solid var(--border-color);">
+                                <i class="fa-solid fa-school text-primary fs-1"></i>
+                            </div>
+                            <h3 class="h5 fw-bold mb-1 text-dark">St. Mary's Primary</h3>
+                            <p class="text-muted small mb-3">London, NW1</p>
+                            <span class="badge bg-success mb-4 px-3 py-2">100% Compliant</span>
+                            <a href="#" class="btn btn-outline-primary w-100">Shop Uniforms</a>
+                        </div>
+                    </div>
+
+                    <!-- School Card 2 -->
+                    <div class="col-md-6 col-lg-4 animate-ready delay-100">
+                        <div class="premium-card p-4 text-center h-100 hover-lift">
+                            <div class="bg-light rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4"
+                                style="width: 100px; height: 100px; border: 1px solid var(--border-color);">
+                                <i class="fa-solid fa-graduation-cap text-primary fs-1"></i>
+                            </div>
+                            <h3 class="h5 fw-bold mb-1 text-dark">Oakridge Academy</h3>
+                            <p class="text-muted small mb-3">Manchester, M1</p>
+                            <span class="badge bg-success mb-4 px-3 py-2">100% Compliant</span>
+                            <a href="#" class="btn btn-outline-primary w-100">Shop Uniforms</a>
+                        </div>
+                    </div>
+
+                    <!-- School Card 3 -->
+                    <div class="col-md-6 col-lg-4 animate-ready delay-200">
+                        <div class="premium-card p-4 text-center h-100 hover-lift">
+                            <div class="bg-light rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4"
+                                style="width: 100px; height: 100px; border: 1px solid var(--border-color);">
+                                <i class="fa-solid fa-building-columns text-primary fs-1"></i>
+                            </div>
+                            <h3 class="h5 fw-bold mb-1 text-dark">Wellington High</h3>
+                            <p class="text-muted small mb-3">Birmingham, B2</p>
+                            <span class="badge bg-success mb-4 px-3 py-2">100% Compliant</span>
+                            <a href="#" class="btn btn-outline-primary w-100">Shop Uniforms</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- How Partnering Works Section -->
+                <div class="mb-5 pb-5 animate-ready">
+                    <div class="text-center mb-5">
+                        <span class="text-accent fw-bold text-uppercase tracking-wider"
+                            style="color: var(--color-primary-accent)">Process</span>
+                        <h2 class="display-6 fw-bold mt-2">How Partnering Works</h2>
+                        <p class="text-muted mx-auto mt-3" style="max-width: 600px;">We make it incredibly easy for
+                            schools to set up a dedicated, compliant uniform portal.</p>
+                    </div>
+                    <div class="row g-4 position-relative">
+                        <!-- Progress Line (desktop only) -->
+                        <div class="d-none d-lg-block position-absolute"
+                            style="top: 25%; left: 10%; right: 10%; height: 2px; background: var(--border-color); z-index: 1;">
+                        </div>
+
+                        <div class="col-lg-3 text-center position-relative z-2">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 border border-primary border-2 shadow-sm"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa-solid fa-file-contract text-primary fs-3"></i>
+                            </div>
+                            <h4 class="h5 fw-bold mb-2">1. Register</h4>
+                            <p class="small text-muted">Sign up your school and share your uniform policy guidelines.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-3 text-center position-relative z-2">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 border border-primary border-2 shadow-sm"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa-solid fa-palette text-primary fs-3"></i>
+                            </div>
+                            <h4 class="h5 fw-bold mb-2">2. Digitize</h4>
+                            <p class="small text-muted">We digitize your logo and curate a specific approved product
+                                list.</p>
+                        </div>
+
+                        <div class="col-lg-3 text-center position-relative z-2">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 border border-primary border-2 shadow-sm"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa-solid fa-globe text-primary fs-3"></i>
+                            </div>
+                            <h4 class="h5 fw-bold mb-2">3. Launch Portal</h4>
+                            <p class="small text-muted">Your custom portal goes live for parents to shop instantly.</p>
+                        </div>
+
+                        <div class="col-lg-3 text-center position-relative z-2">
+                            <div class="bg-white rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4 border border-primary border-2 shadow-sm"
+                                style="width: 80px; height: 80px;">
+                                <i class="fa-solid fa-hand-holding-dollar text-primary fs-3"></i>
+                            </div>
+                            <h4 class="h5 fw-bold mb-2">4. Earn Rebates</h4>
+                            <p class="small text-muted">Receive a percentage of all sales back to fund school
+                                activities.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Onboarding CTA -->
+                <div class="premium-card overflow-hidden border-0 position-relative p-5 text-center animate-ready delay-300"
+                    style="background: #233b5d !important; border-radius: var(--border-radius-xl);">
+                    <!-- Decorative background elements -->
+                    <i class="fa-solid fa-building-columns position-absolute"
+                        style="font-size: 250px; opacity: 0.03; top: -50px; right: -50px; color: #fff;"></i>
+                    <i class="fa-solid fa-graduation-cap position-absolute"
+                        style="font-size: 150px; opacity: 0.03; bottom: -20px; left: -20px; color: #fff;"></i>
+
+                    <div class="position-relative z-1 py-4">
+                        <span class="text-accent fw-bold text-uppercase tracking-wider d-block mb-3"
+                            style="color: var(--color-secondary-accent); font-size: 14px; letter-spacing: 2px;">School
+                            Administrators</span>
+                        <h2 class="display-6 fw-bold mb-4 text-white">Can't Find Your School?</h2>
+                        <p class="fs-5 opacity-75 mb-5 text-white mx-auto" style="max-width: 700px; line-height: 1.6;">
+                            We are rapidly expanding our network of partnered schools. Register your school today to set
+                            up a customized, 100% compliant uniform portal and start earning cash back through our
+                            exclusive rebate programs.
+                        </p>
+                        <div class="d-flex justify-content-center gap-3 flex-wrap">
+                            <a href="bulk-orders.html" class="btn fw-bold"
+                                style="background: var(--color-secondary-accent); color: var(--color-primary); padding: 12px 35px; border: none; height: 52px;">Partner
+                                With Us</a>
+                        </div>
+                    </div>
+                </div>
+
+                <style>
+                    .hover-lift {
+                        transition: transform 0.3s ease, box-shadow 0.3s ease;
+                    }
+
+                    .hover-lift:hover {
+                        transform: translateY(-10px);
+                        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+                    }
+                </style>
+            </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="premium-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand d-flex align-items-center fw-bold mb-3" style="color: #FFF; font-size: 24px;"
+                        href="index.html">
+                        <i class="fa-solid fa-shield-halved me-2 text-accent"
+                            style="color: var(--color-secondary-accent)"></i>
+                        SchoolReady
+                    </a>
+                    <p style="color: rgba(255,255,255,0.7)">The premium home for schoolwear. Making school prep simpler
+                        for parents and schools.</p>
+
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1 col-md-4">
+                    <h5>Shop</h5>
+                    <a href="schools.html">Schools</a>
+                    <a href="uniforms.html">Uniforms</a>
+                    <a href="collections.html">Collections</a>
+                    <a href="size-guide.html">Size Guide</a>
+                </div>
+                <div class="col-lg-2 col-md-4">
+                    <h5>Parents</h5>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Size Help</a>
+                    <a href="#">Care Guide</a>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5>Schools</h5>
+                    <a href="bulk-orders.html">Bulk Orders</a>
+                    <a href="#">Partnerships</a>
+                    <a href="#">School Enquiries</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 SchoolReady. All rights reserved.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
