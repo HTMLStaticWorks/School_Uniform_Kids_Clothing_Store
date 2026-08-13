@@ -180,7 +180,7 @@ p {
   box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
 }
 
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
   .navbar-collapse {
     position: absolute;
     top: 100%;
@@ -459,4 +459,15 @@ body.theme-yellow .bg-primary {
         z-index: 2;
         position: relative;
     }
+}
+
+/* Custom Quote Button Hover */
+.btn-quote {
+    transition: all 0.3s ease;
+}
+.btn-quote:hover {
+    background-color: #b5894b !important;
+    color: #fff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(200, 155, 93, 0.4);
 }

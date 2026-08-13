@@ -127,3 +127,68 @@
   color: #ffffff !important;
 }
 
+
+[data-theme="dark"] .bg-light {
+  background-color: var(--bg-secondary) !important;
+  color: var(--text-dark) !important;
+}
+
+[data-theme="dark"] .nav-pills .nav-link.active,
+[data-theme="dark"] .nav-pills .show > .nav-link {
+    background-color: #1D2733 !important;
+    color: #fff !important;
+}
+
+[data-theme="dark"] .accordion-button,
+[data-theme="dark"] .accordion-item {
+    background-color: var(--bg-card) !important;
+    color: var(--text-dark) !important;
+}
+[data-theme="dark"] .accordion-button:not(.collapsed) {
+    background-color: var(--bg-secondary) !important;
+    color: var(--text-dark) !important;
+}
+[data-theme="dark"] .accordion-button::after {
+    filter: invert(1);
+}
+
+[data-theme="dark"] .still-not-sure-bg {
+    background-color: #1D2733 !important;
+}
+
+[data-theme="dark"] .form-control {
+    background-color: var(--bg-secondary) !important;
+    color: #fff !important;
+    border-color: var(--border-color) !important;
+}
+[data-theme="dark"] .form-control::placeholder {
+    color: #a3aab3 !important;
+}
+[data-theme="dark"] .form-label, 
+[data-theme="dark"] label {
+    color: #f8f9fa !important;
+}
+[data-theme="dark"] .navbar-toggler-icon {
+    filter: invert(1);
+}
+
+/* Auth pages dark mode fixes */
+[data-theme="dark"] .input-group[style*="background: #fff"] {
+    background-color: var(--bg-secondary) !important;
+}
+[data-theme="dark"] .input-group .form-control {
+    background-color: transparent !important;
+    color: #fff !important;
+}
+[data-theme="dark"] .toggle-password {
+    color: #fff !important;
+}
+[data-theme="dark"] .btn[style*="background-color: #fff"] {
+    background-color: var(--bg-secondary) !important;
+    border-color: var(--border-color) !important;
+    color: #fff !important;
+}
+
+[data-theme="dark"] .auth-bottom-text {
+    color: #fff !important;
+}
