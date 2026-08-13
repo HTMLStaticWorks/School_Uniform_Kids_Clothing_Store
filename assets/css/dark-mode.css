@@ -1,0 +1,129 @@
+/* 
+ * Dark Mode Theme
+ * Colors are updated based on the specifications.
+ * Background: #10151B
+ * Card: #19212A
+ * Text: #F4F6F8
+ */
+
+[data-theme="dark"] {
+  --bg-primary: #10151B;
+  --bg-secondary: #0d1116;
+  --bg-card: #19212A;
+  
+  --text-dark: #F4F6F8;
+  --text-secondary: #a3aab3;
+  --border-color: rgba(255, 255, 255, 0.10);
+  
+  --color-primary: #F4F6F8; /* In dark mode, headings are light */
+  
+  /* Primary buttons in dark mode might need adjusting if they used navy before, but we can keep navy as a brand color or switch it to gold */
+}
+
+[data-theme="dark"] body {
+  background-color: var(--bg-primary);
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] h1, 
+[data-theme="dark"] h2, 
+[data-theme="dark"] h3, 
+[data-theme="dark"] h4, 
+[data-theme="dark"] h5, 
+[data-theme="dark"] h6 {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .premium-card {
+  background: var(--bg-card);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .navbar {
+  background-color: var(--bg-card);
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .nav-link {
+  color: var(--text-dark);
+}
+
+[data-theme="dark"] .btn-primary {
+  background-color: #2c4a75; /* Lighter navy for dark mode visibility */
+  color: #FFF;
+}
+[data-theme="dark"] .btn-primary:hover {
+  background-color: #3b5f92;
+}
+
+[data-theme="dark"] .btn-secondary {
+  color: var(--text-dark);
+  border-color: var(--text-dark);
+}
+[data-theme="dark"] .btn-secondary:hover {
+  background-color: var(--text-dark);
+  color: var(--bg-primary);
+}
+
+/* Footer Dark Mode Override */
+[data-theme="dark"] .premium-footer {
+  background-color: var(--bg-card);
+  border-top: 1px solid var(--border-color);
+}
+[data-theme="dark"] .premium-footer h5 {
+  color: var(--text-dark);
+}
+[data-theme="dark"] .premium-footer a, 
+[data-theme="dark"] .premium-footer p, 
+[data-theme="dark"] .premium-footer div:not(.social-icons) {
+  color: var(--text-secondary) !important;
+}
+[data-theme="dark"] .premium-footer a:hover {
+  color: var(--text-dark) !important;
+}
+[data-theme="dark"] .footer-bottom {
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+}
+
+/* Scroll To Top Dark Mode */
+[data-theme="dark"] .scroll-top-btn {
+  background-color: var(--bg-card);
+  color: var(--text-dark);
+  border: 1px solid var(--border-color);
+}
+[data-theme="dark"] .scroll-top-btn:hover {
+  background-color: var(--text-dark);
+  color: var(--bg-primary);
+}
+
+/* Yellow Theme Dark Mode Overrides */
+[data-theme="dark"] body.theme-yellow .btn-primary {
+  background-color: var(--color-secondary-accent) !important;
+  color: #10151B !important;
+}
+[data-theme="dark"] body.theme-yellow .btn-primary:hover {
+  background-color: #b5894b !important;
+}
+[data-theme="dark"] body.theme-yellow .btn-outline-primary {
+  color: var(--color-secondary-accent) !important;
+  border-color: var(--color-secondary-accent) !important;
+}
+[data-theme="dark"] body.theme-yellow .btn-outline-primary:hover {
+  background-color: var(--color-secondary-accent) !important;
+  color: #10151B !important;
+}
+
+/* Active Nav Link in Dark Mode */
+[data-theme="dark"] .navbar-nav .nav-link.active {
+  color: var(--color-primary) !important; /* This is #F4F6F8 in dark mode */
+}
+[data-theme="dark"] .navbar-brand {
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .navbar #themeToggle,
+[data-theme="dark"] .navbar #rtlToggle {
+  color: #ffffff !important;
+}
+
