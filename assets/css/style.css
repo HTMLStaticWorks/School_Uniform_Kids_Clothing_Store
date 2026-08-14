@@ -139,6 +139,14 @@ p {
   background-color: #b5894b;
 }
 
+.btn-custom-hover {
+  transition: transform 0.3s ease, filter 0.3s ease !important;
+}
+.btn-custom-hover:hover {
+  transform: translateY(-2px);
+  filter: brightness(0.9) !important;
+}
+
 /* Theme and RTL Toggles (Navbar) */
 .navbar #themeToggle,
 .navbar #rtlToggle {
@@ -471,3 +479,9 @@ body.theme-yellow .bg-primary {
     transform: translateY(-2px);
     box-shadow: 0 4px 12px rgba(200, 155, 93, 0.4);
 }
+
+.social-btn-hover:hover { background-color: #f8f9fa !important; border-color: #adb5bd !important; transform: translateY(-1px); }
+
+@media (max-width: 1199.98px) { .navbar-collapse > .d-flex { margin-top: 1.5rem !important; margin-bottom: 1rem !important; } }
+
+.auth-social-btn { border: 1px solid #ced4da; background-color: #fff; color: var(--text-dark); }

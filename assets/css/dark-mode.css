@@ -192,3 +192,9 @@
 [data-theme="dark"] .auth-bottom-text {
     color: #fff !important;
 }
+
+[data-theme='dark'] .text-muted { color: var(--text-secondary) !important; }
+[data-theme='dark'] label.form-label { color: var(--text-dark) !important; }
+
+[data-theme='dark'] .auth-social-btn { background-color: #19212A; border-color: #2c3643; color: #fff; }
+[data-theme='dark'] .auth-social-btn:hover { background-color: #232d39 !important; border-color: #3b4655 !important; }
