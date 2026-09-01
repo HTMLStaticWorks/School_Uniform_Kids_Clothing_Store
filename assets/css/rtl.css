@@ -56,3 +56,21 @@
   margin-left: 0.5em;
   margin-right: -1.5em;
 }
+
+/* About Page Timeline RTL Fixes */
+[dir="rtl"] .timeline-item.left {
+    left: auto;
+    right: 0;
+}
+[dir="rtl"] .timeline-item.right {
+    left: auto;
+    right: 50%;
+}
+[dir="rtl"] .timeline-item.left::after {
+    right: auto;
+    left: -10px;
+}
+[dir="rtl"] .timeline-item.right::after {
+    left: auto;
+    right: -10px;
+}
